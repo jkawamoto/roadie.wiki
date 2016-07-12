@@ -1,3 +1,4 @@
+Contents
 - [Home](Home)
 - [Installation](Installation)
 - [Configuration](Configuration)
@@ -7,3 +8,4 @@
 
 日本語
 - [トップ](Home-ja)
+- [インストール](Installation_ja)

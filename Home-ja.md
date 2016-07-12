@@ -7,7 +7,7 @@
 また仮想マシンにログインして作業することなく簡単にクラウド環境でプログラムを実行することができます．
 
 ## 項目
-- [Installation](Installation)
+- [インストール](Installation_ja)
 - [Configuration](Configuration)
 - [Run your program](Execution)
 - [Logging](Logging)
@@ -46,7 +46,7 @@ upload:
 1. プログラムの実行に必要なパッケージとして `unrar` パッケージをインストールする．
 2. http://mmnet.iis.sinica.edu.tw/dl/wowah/wowah.rar
   から解析対象のデータファイルをダウンロードする．
-3. `unrar` を使って取得した RAR ファイルを解答する．
+3. `unrar` を使って取得した RAR ファイルを解凍する．
 4. アップロードしたソースコードに含まれている `analyze` コマンドを使って解析を行う．
 5. `analyze` コマンドが出力した `*.png` ファイルをクラウドへアップロードする．
 
