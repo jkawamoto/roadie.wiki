@@ -8,8 +8,8 @@
 
 ## 項目
 - [インストール](Installation_ja)
-- [Configuration](Configuration)
-- [Run your program](Execution)
+- [設定変更](Configuration_ja)
+- [プログラムの実行](Execution_ja)
 - [Logging](Logging)
 - [Data handling](Data)
 
