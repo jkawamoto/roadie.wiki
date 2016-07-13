@@ -7,5 +7,6 @@ Contents
 - [Data handling](Data)
 
 日本語
-- [トップ](Home-ja)
+- [トップ](Home_ja)
 - [インストール](Installation_ja)
+- [設定変更](Configuration_ja)
