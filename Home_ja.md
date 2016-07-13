@@ -11,7 +11,7 @@
 - [設定変更](Configuration_ja)
 - [プログラムの実行](Execution_ja)
 - [ステータスとログ](Logging_ja)
-- [Data handling](Data)
+- [ファイルの管理](Data_ja)
 
 ## 簡単な使用例
 `roadie` では，[YAML](https://ja.wikipedia.org/wiki/YAML) 形式のスクリプトファイル

@@ -12,3 +12,4 @@ Contents
 - [設定変更](Configuration_ja)
 - [プログラムの実行](Execution_ja)
 - [ステータスとログ](Logging_ja)
+- [ファイルの管理](Data_ja)
