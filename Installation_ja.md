@@ -25,6 +25,13 @@ $ go get github.com/jkawamoto/roadie
 
 この場合，実行ファイルは `$GOPATH/bin` に保存されます．
 
+また，mac の場合は [Homebrew](http://brew.sh/) でもインストールできます．
+
+```sh
+$ brew tap jkawamoto/roadie
+$ brew install roadie
+```
+
 
 ## 初期設定
 Google Cloud Platform では，プロジェクトという単位でリソースを管理しています．

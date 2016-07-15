@@ -23,6 +23,13 @@ $ go get github.com/jkawamoto/roadie
 Then, the binary will be installed in `$GOPATH/bin`.
 In this case, you need to install `go` before running `go get`.
 
+If you are using mac, you can install `roadie` via [Homebrew](http://brew.sh/).
+
+```sh
+$ brew tap jkawamoto/roadie
+$ brew install roadie
+```
+
 ## Initialization
 Each project needs to initialize roadie and notifies the *project ID* and
 a bucket name.
